@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breyy Creative Agency - Kami Membangun Situs Web Modern</title>
+    <link rel="stylesheet" href="./assets/styles/style.css">
+</head>
+<body>
+
+    <!-- Navbar Responsif -->
+    <header>
+        <div class="container navbar-content">
+            <!-- Logo -->
+            <a href="#hero" class="logo">
+                Breyy<span>.</span>
+            </a>
+            
+            <!-- Navigasi Desktop -->
+            <nav class="nav-desktop">
+                <a href="#hero">Beranda</a>
+                <a href="#services">Layanan</a>
+                <a href="#about">Tentang Kami</a>
+                <button id="cta-desktop">Dapatkan Penawaran</button>
+            </nav>
+
+            <!-- Tombol Menu Mobile -->
+            <button id="mobile-menu-button" class="mobile-menu-button">
+                <svg class="w-6 h-6" width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </div>
+        
+        <!-- Menu Mobile (Tersembunyi) -->
+        <div id="mobile-menu" class="container">
+            <a href="#hero" onclick="closeMobileMenu()">Beranda</a>
+            <a href="#services" onclick="closeMobileMenu()">Layanan</a>
+            <a href="#about" onclick="closeMobileMenu()">Tentang Kami</a>
+            <button id="cta-mobile">Dapatkan Penawaran</button>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. Hero Section -->
+        <section id="hero">
+            <div class="container hero-content">
+                <h1>
+                    Kami Membangun <span class="text-secondary">Situs Web Modern</span>
+                </h1>
+                <p>
+                    Breyy Creative Agency membantu bisnis Anda berkembang secara digital melalui desain web yang strategis, pengembangan frontend & backend yang tangguh, dan branding yang kuat.
+                </p>
+                <div class="hero-actions">
+                    <button id="cta-hero" class="hero-btn">
+                        Mulai Proyek Anda
+                    </button>
+                    <a href="#services">
+                        Lihat Layanan
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Services Section -->
+        <section id="services">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Layanan Kami</h2>
+                    <p>Apa yang Kami Tawarkan?</p>
+                </div>
+                
+                <div class="services-grid">
+                    
+                    <!-- Service Card 1: Desain Web -->
+                    <div class="service-card">
+                        <div class="icon">
+                            <svg class="w-10 h-10" width="40" height="40" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17l-5-5 5-5m7 10l5-5-5-5M12 21v-2M12 3v2M4 12H2m20 0h-2M18.364 5.636l-1.414 1.414M7.05 16.95l-1.414 1.414M16.95 7.05l1.414-1.414M7.05 7.05L5.636 5.636"></path></svg>
+                        </div>
+                        <h3>Desain Web</h3>
+                        <p>
+                            Menciptakan pengalaman pengguna (UX/UI) yang intuitif dan estetika visual yang menarik untuk meningkatkan konversi.
+                        </p>
+                    </div>
+
+                    <!-- Service Card 2: Pengembangan Frontend -->
+                    <div class="service-card">
+                        <div class="icon">
+                            <svg class="w-10 h-10" width="40" height="40" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                        </div>
+                        <h3>Pengembangan Frontend</h3>
+                        <p>
+                            Mengubah desain menjadi kode (HTML, CSS, JS) yang responsif, cepat, dan sesuai standar W3C.
+                        </p>
+                    </div>
+
+                    <!-- Service Card 3: Branding & Identitas -->
+                    <div class="service-card">
+                        <div class="icon">
+                            <svg class="w-10 h-10" width="40" height="40" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        </div>
+                        <h3>Branding & Identitas</h3>
+                        <p>
+                            Membangun identitas visual yang kohesif, mulai dari logo hingga panduan gaya merek.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. About Section (Tim) -->
+        <section id="about">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Tim Kreatif Kami</h2>
+                    <p>Sosok di Balik Breyy Agency</p>
+                </div>
+
+                <div class="team-grid">
+                    
+                    <!-- Tim Member 1 -->
+                    <div class="team-member">
+                        <img src="https://images.unsplash.com/vector-1740737650825-1ce4f5377085?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8YXZhdGFyfGVufDB8fDB8fHww" onerror="this.onerror=null;this.src='https://placehold.co/128x128/9CA3AF/FFFFFF?text=B+S';" alt="[Foto Budi Sang Strategis]">
+                        <h3>Budi Sang Strategis</h3>
+                        <p>Chief Visionary Officer</p>
+                        <p>Bertanggung jawab meramu kopi dan memastikan setiap proyek memiliki visi yang jelas.</p>
+                    </div>
+
+                    <!-- Tim Member 2 -->
+                    <div class="team-member">
+                        <img src="https://images.unsplash.com/vector-1740737650825-1ce4f5377085?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8YXZhdGFyfGVufDB8fDB8fHww" onerror="this.onerror=null;this.src='https://placehold.co/128x128/FBBF24/374151?text=S+P';" alt="[Foto Sarah Si Pixel]">
+                        <h3>Sarah Si Pixel</h3>
+                        <p>Lead UX/UI Designer</p>
+                        <p>Menjaga kerapian 1 pixel, ia memastikan desain kami selalu sempurna dan responsif.</p>
+                    </div>
+
+                    <!-- Tim Member 3 -->
+                    <div class="team-member">
+                        <img src="https://placehold.co/128x128/9CA3AF/FFFFFF?text=M+U" onerror="this.onerror=null;this.src='https://placehold.co/128x128/9CA3AF/FFFFFF?text=J+K';" alt="[Foto Jono Sang Coder]">
+                        <h3>M. Mughni Dev</h3>
+                        <p>Head of Frontend & Backend</p>
+                        <p>Spesialis di bidang Pengembangan Website. Ia hidup di dalam terminal.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. CTA Section (Dapatkan Penawaran) -->
+        <section id="contact">
+            <div class="container">
+                <h2>Siap Mengubah Ide Anda Menjadi Kenyataan?</h2>
+                <p>
+                    Mari diskusikan proyek Anda. Kami akan memberikan penawaran yang transparan dan kompetitif.
+                </p>
+                
+                <div class="form-container">
+                    <form id="quote-form">
+                        <div>
+                            <input type="text" id="name" placeholder="Nama Lengkap" required>
+                        </div>
+                        <div>
+                            <input type="email" id="email" placeholder="Email Anda" required>
+                        </div>
+                        <div>
+                            <textarea id="project-details" rows="4" placeholder="Jelaskan secara singkat kebutuhan proyek Anda (misal: Landing page perusahaan, E-commerce, dll .)" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">
+                            Kirim
+                        </button>
+                    </form>
+                    <div id="form-message" class="hidden"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Mughni. Semua hak dilindungi.</p>
+            <div class="footer-links">
+                <a href="#">Kebijakan Privasi</a> | 
+                <a href="#">Syarat & Ketentuan</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./assets/scripts/javascript.js"></script>
+</body>
+</html>

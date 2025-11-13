@@ -1,0 +1,588 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap");
+
+:root {
+  /* Warna */
+  --primary: #1d4ed8; /* Biru Tua Profesional */
+  --secondary: #f59e0b; /* Kuning/Oranye Aksen */
+  --text-dark: #1f2937;
+  --text-light: #f9fafb;
+  --bg-light: #f9fafb;
+  --bg-mid: #e5e7eb;
+  --white: #ffffff;
+
+  /* Tipografi */
+  --font-family: "Inter", sans-serif;
+
+  /* Jarak */
+  --max-width: 1280px;
+  --padding-x-sm: 1rem; /* 16px */
+  --padding-x-md: 1.5rem; /* 24px */
+  --padding-x-lg: 2rem; /* 32px */
+  --radius-lg: 0.75rem; /* 12px */
+  --radius-xl: 1rem; /* 16px */
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+/* Container pusat */
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding-left: var(--padding-x-sm);
+  padding-right: var(--padding-x-sm);
+}
+
+/* Media Queries untuk Padding Responsif */
+@media (min-width: 640px) {
+  .container {
+    padding-left: var(--padding-x-md);
+    padding-right: var(--padding-x-md);
+  }
+}
+@media (min-width: 1024px) {
+  .container {
+    padding-left: var(--padding-x-lg);
+    padding-right: var(--padding-x-lg);
+  }
+}
+
+/* Transisi Global */
+a,
+button,
+div {
+  transition: all 0.3s ease-in-out;
+}
+
+/* -------------------------------------- */
+/* 2. Header dan Navigasi */
+/* -------------------------------------- */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background-color: var(--white);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+  height: 5rem; /* 80px */
+  display: flex;
+  align-items: center;
+}
+
+.navbar-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+}
+
+.logo {
+  font-size: 1.5rem; /* 24px */
+  font-weight: 800;
+  color: var(--primary);
+  text-decoration: none;
+  letter-spacing: -0.05em;
+}
+
+.logo span {
+  color: var(--secondary);
+}
+
+.nav-desktop {
+  display: none;
+  gap: 2rem; /* 32px */
+}
+
+.nav-desktop a {
+  color: #4b5563; /* gray-600 */
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.5rem 0;
+}
+
+.nav-desktop a:hover {
+  color: var(--primary);
+}
+
+/* Tombol CTA (Desktop) */
+#cta-desktop {
+  background-color: var(--secondary);
+  color: var(--white);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-lg);
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(245, 158, 11, 0.3);
+}
+
+#cta-desktop:hover {
+  background-color: #d97706; /* yellow-600 */
+}
+
+/* Tombol Menu Mobile */
+.mobile-menu-button {
+  display: block;
+  background: none;
+  border: none;
+  padding: 0.5rem;
+  cursor: pointer;
+  color: #4b5563;
+}
+
+.mobile-menu-button:hover {
+  color: var(--primary);
+}
+
+/* Menu Mobile Tersembunyi */
+#mobile-menu {
+  display: none;
+  background-color: var(--white);
+  padding-bottom: 1rem;
+}
+
+#mobile-menu a,
+#cta-mobile {
+  display: block;
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  color: #4b5563;
+  font-size: 0.875rem; /* sm */
+}
+
+#mobile-menu a:hover {
+  background-color: #f3f4f6; /* gray-100 */
+}
+
+#cta-mobile {
+  background-color: var(--primary);
+  color: var(--white);
+  border: none;
+  text-align: left;
+  margin-top: 0.5rem;
+}
+#cta-mobile:hover {
+  background-color: #1e40af; /* blue-800 */
+}
+
+/* Media Query untuk Desktop Nav */
+@media (min-width: 768px) {
+  .mobile-menu-button,
+  #mobile-menu {
+    display: none !important;
+  }
+  .nav-desktop {
+    display: flex;
+  }
+}
+
+/* -------------------------------------- */
+/* 3. Hero Section */
+/* -------------------------------------- */
+#hero {
+  position: relative;
+  background-color: #111827; /* gray-900 */
+  color: var(--white);
+  height: 100vh;
+  padding: 6rem 0; /* pt-24 pb-32 */
+  overflow: hidden;
+  text-align: center;
+}
+@media (min-width: 640px) {
+  #hero {
+    padding: 8rem 0; /* sm:pt-32 sm:pb-40 */
+  }
+}
+
+#hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  opacity: 0.1;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+}
+
+.hero-content {
+  position: relative;
+  max-width: 64rem; /* max-w-7xl */
+  margin: 0 auto;
+}
+
+#hero h1 {
+  font-size: 2.25rem; /* 4xl */
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  margin-bottom: 1rem;
+  line-height: 1.25;
+}
+@media (min-width: 640px) {
+  #hero h1 {
+    font-size: 3.75rem; /* 6xl */
+  }
+}
+
+#hero h1 span {
+  color: var(--secondary);
+}
+
+#hero p {
+  margin-top: 1rem;
+  font-size: 1.125rem; /* lg */
+  color: #d1d5db; /* gray-300 */
+  max-width: 48rem; /* max-w-3xl */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-actions {
+  margin-top: 2.5rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.hero-btn {
+  padding: 0.75rem 2rem;
+  border-radius: var(--radius-xl);
+  font-weight: 700;
+  font-size: 1.125rem;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+#cta-hero {
+  background-color: var(--secondary);
+  color: var(--text-dark);
+  transform: scale(1);
+}
+
+#cta-hero:hover {
+  background-color: #fbbf24; /* yellow-400 */
+  transform: scale(1.05);
+}
+
+.hero-actions a {
+  background-color: #4b5563; /* gray-700 */
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: var(--radius-xl);
+  padding: 0.75rem 2rem;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+.hero-actions a:hover {
+  background-color: #374151; /* gray-600 */
+}
+
+/* -------------------------------------- */
+/* 4. Service Section */
+/* -------------------------------------- */
+#services {
+  padding: 5rem 0; /* py-20 */
+  background-color: var(--white);
+}
+@media (min-width: 640px) {
+  #services {
+    padding: 7rem 0; /* sm:py-28 */
+  }
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.section-header h2 {
+  font-size: 1rem;
+  color: var(--primary);
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.section-header p {
+  margin-top: 0.5rem;
+  font-size: 1.875rem; /* 3xl */
+  font-weight: 800;
+  color: var(--text-dark);
+}
+@media (min-width: 640px) {
+  .section-header p {
+    font-size: 2.25rem; /* 4xl */
+  }
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem; /* 32px */
+}
+@media (min-width: 768px) {
+  .services-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.service-card {
+  background-color: var(--white);
+  padding: 2rem;
+  border-radius: var(--radius-xl);
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+  border: 1px solid #f3f4f6; /* gray-100 */
+  cursor: pointer;
+}
+
+.service-card:hover {
+  box-shadow: 0 20px 25px rgba(0, 0, 0, 0.15);
+}
+
+.service-card .icon {
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+
+.service-card h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 0.75rem;
+}
+
+.service-card p {
+  color: #4b5563; /* gray-600 */
+}
+
+/* -------------------------------------- */
+/* 5. About Section (Tim) */
+/* -------------------------------------- */
+#about {
+  padding: 5rem 0;
+  background-color: var(--bg-mid); /* gray-100 */
+}
+@media (min-width: 640px) {
+  #about {
+    padding: 7rem 0;
+  }
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem; /* 40px */
+}
+@media (min-width: 640px) {
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 1024px) {
+  .team-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.team-member {
+  text-align: center;
+  background-color: var(--white);
+  padding: 1.5rem;
+  border-radius: var(--radius-xl);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+/* Garis Aksen */
+.team-member:nth-child(1) {
+  border-top: 4px solid var(--primary);
+}
+.team-member:nth-child(2) {
+  border-top: 4px solid var(--secondary);
+}
+.team-member:nth-child(3) {
+  border-top: 4px solid var(--primary);
+}
+
+.team-member img {
+  width: 8rem; /* 128px */
+  height: 8rem; /* 128px */
+  border-radius: 50%;
+  margin: 0 auto 1rem;
+  object-fit: cover;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.team-member h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.team-member p:nth-child(3) {
+  /* Jabatan */
+  font-weight: 500;
+  margin-top: 0.25rem;
+}
+.team-member:nth-child(1) p:nth-child(3) {
+  color: var(--primary);
+}
+.team-member:nth-child(2) p:nth-child(3) {
+  color: var(--secondary);
+}
+.team-member:nth-child(3) p:nth-child(3) {
+  color: var(--primary);
+}
+
+.team-member p:last-child {
+  /* Deskripsi */
+  margin-top: 0.5rem;
+  color: #4b5563; /* gray-600 */
+  font-size: 0.875rem; /* sm */
+}
+
+/* -------------------------------------- */
+/* 6. CTA / Contact Section */
+/* -------------------------------------- */
+#contact {
+  padding: 5rem 0;
+  background-color: var(--primary);
+  text-align: center;
+}
+@media (min-width: 640px) {
+  #contact {
+    padding: 7rem 0;
+  }
+}
+
+#contact h2 {
+  font-size: 1.875rem; /* 3xl */
+  font-weight: 800;
+  margin-bottom: 1rem;
+  color: var(--white);
+}
+@media (min-width: 640px) {
+  #contact h2 {
+    font-size: 2.25rem; /* 4xl */
+  }
+}
+
+#contact p {
+  font-size: 1.125rem; /* lg */
+  color: #bfdbfe; /* blue-200 */
+  margin-bottom: 2rem;
+}
+
+.form-container {
+  background-color: var(--white);
+  padding: 1.5rem;
+  border-radius: var(--radius-xl);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  max-width: 32rem;
+  margin: 0 auto;
+}
+
+#quote-form div {
+  margin-bottom: 1rem;
+}
+
+#quote-form input,
+#quote-form textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #d1d5db; /* gray-300 */
+  border-radius: var(--radius-lg);
+  font-size: 1rem;
+  color: var(--text-dark);
+  outline: none;
+}
+
+#quote-form input:focus,
+#quote-form textarea:focus {
+  border-color: var(--secondary);
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.5);
+}
+
+#quote-form textarea {
+  resize: vertical;
+}
+
+.submit-btn {
+  width: 100%;
+  background-color: var(--secondary);
+  color: var(--text-dark);
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius-lg);
+  font-weight: 700;
+  font-size: 1.125rem;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(245, 158, 11, 0.4);
+}
+
+.submit-btn:hover {
+  background-color: #fbbf24; /* yellow-400 */
+  transform: scale(1.01);
+}
+
+.submit-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+#form-message {
+  margin-top: 1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #4b5563; /* default gray */
+}
+
+.text-green-success {
+  color: #10b981;
+} /* emerald-500 */
+
+/* -------------------------------------- */
+/* 7. Footer */
+/* -------------------------------------- */
+footer {
+  background-color: #1f2937; /* gray-800 */
+  color: var(--white);
+  padding: 2rem 0;
+  text-align: center;
+}
+
+footer p {
+  font-size: 0.875rem; /* sm */
+  color: #9ca3af; /* gray-400 */
+}
+
+footer .footer-links {
+  margin-top: 0.5rem;
+  font-size: 0.75rem; /* xs */
+  color: #6b7280; /* gray-500 */
+}
+
+footer a {
+  color: #6b7280;
+  text-decoration: none;
+  margin: 0 0.5rem;
+}
+
+footer a:hover {
+  color: var(--white);
+}
